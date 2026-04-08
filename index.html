@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini E-Commerce</title>
+</head>
+<body>
+
+<h2>Products</h2>
+
+<button onclick="addCart()">Add to Cart</button>
+
+<p id="total">Total: 0</p>
+
+<script>
+let total = 0;
+
+function addCart() {
+   total += 500;
+   document.getElementById("total").innerText = "Total: " + total;
+}
+</script>
+
+</body>
+</html>
